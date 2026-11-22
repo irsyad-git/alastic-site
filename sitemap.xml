@@ -10,25 +10,25 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/"/>
   </url>
-  <url><loc>https://alastic.id/about.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/about.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/about.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/about.html"/>
+  <url><loc>https://alastic.id/about</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/about"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/about"/>
   </url>
-  <url><loc>https://alastic.id/id/about.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/about.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/about.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/about.html"/>
+  <url><loc>https://alastic.id/id/about</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/about"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/about"/>
   </url>
-  <url><loc>https://alastic.id/privacy.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/privacy.html"/>
+  <url><loc>https://alastic.id/privacy</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/privacy"/>
   </url>
-  <url><loc>https://alastic.id/id/privacy.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/privacy.html"/>
+  <url><loc>https://alastic.id/id/privacy</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/privacy"/>
   </url>
   <url><loc>https://alastic.id/guides/</loc><lastmod>2026-10-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/"/>
@@ -40,102 +40,104 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/"/>
   </url>
-  <url><loc>https://alastic.id/guides/prepaid-electricity-tracking.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/prepaid-electricity-tracking.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/token-listrik-prabayar.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/prepaid-electricity-tracking.html"/>
+  <url><loc>https://alastic.id/guides/prepaid-electricity-tracking</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/prepaid-electricity-tracking"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/token-listrik-prabayar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/prepaid-electricity-tracking"/>
   </url>
-  <url><loc>https://alastic.id/id/guides/token-listrik-prabayar.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/prepaid-electricity-tracking.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/token-listrik-prabayar.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/prepaid-electricity-tracking.html"/>
+  <url><loc>https://alastic.id/id/guides/token-listrik-prabayar</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/prepaid-electricity-tracking"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/token-listrik-prabayar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/prepaid-electricity-tracking"/>
   </url>
-  <url><loc>https://alastic.id/guides/qr-payment-scams.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/qr-payment-scams.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/qris-aman-sebelum-bayar.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/qr-payment-scams.html"/>
+  <url><loc>https://alastic.id/guides/qr-payment-scams</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/qr-payment-scams"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/qris-aman-sebelum-bayar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/qr-payment-scams"/>
   </url>
-  <url><loc>https://alastic.id/id/guides/qris-aman-sebelum-bayar.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/qr-payment-scams.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/qris-aman-sebelum-bayar.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/qr-payment-scams.html"/>
+  <url><loc>https://alastic.id/id/guides/qris-aman-sebelum-bayar</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/qr-payment-scams"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/qris-aman-sebelum-bayar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/qr-payment-scams"/>
   </url>
-  <url><loc>https://alastic.id/guides/vehicle-service-intervals.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/vehicle-service-intervals.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/vehicle-service-intervals.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/vehicle-service-intervals.html"/>
+  <url><loc>https://alastic.id/guides/vehicle-service-intervals</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/vehicle-service-intervals"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/vehicle-service-intervals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/vehicle-service-intervals"/>
   </url>
-  <url><loc>https://alastic.id/id/guides/vehicle-service-intervals.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/vehicle-service-intervals.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/vehicle-service-intervals.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/vehicle-service-intervals.html"/>
+  <url><loc>https://alastic.id/id/guides/vehicle-service-intervals</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/vehicle-service-intervals"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/vehicle-service-intervals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/vehicle-service-intervals"/>
   </url>
-  <url><loc>https://alastic.id/guides/food-dates-explained.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/food-dates-explained.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/food-dates-explained.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/food-dates-explained.html"/>
+  <url><loc>https://alastic.id/guides/food-dates-explained</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/food-dates-explained"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/food-dates-explained"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/food-dates-explained"/>
   </url>
-  <url><loc>https://alastic.id/id/guides/food-dates-explained.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/food-dates-explained.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/food-dates-explained.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/food-dates-explained.html"/>
+  <url><loc>https://alastic.id/id/guides/food-dates-explained</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/food-dates-explained"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/food-dates-explained"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/food-dates-explained"/>
   </url>
-  <url><loc>https://alastic.id/guides/houseplant-watering-schedule.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/houseplant-watering-schedule.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/houseplant-watering-schedule.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/houseplant-watering-schedule.html"/>
+  <url><loc>https://alastic.id/guides/houseplant-watering-schedule</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/houseplant-watering-schedule"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/houseplant-watering-schedule"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/houseplant-watering-schedule"/>
   </url>
-  <url><loc>https://alastic.id/id/guides/houseplant-watering-schedule.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/houseplant-watering-schedule.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/houseplant-watering-schedule.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/houseplant-watering-schedule.html"/>
+  <url><loc>https://alastic.id/id/guides/houseplant-watering-schedule</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/houseplant-watering-schedule"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/houseplant-watering-schedule"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/houseplant-watering-schedule"/>
   </url>
-  <url><loc>https://alastic.id/guides/find-forgotten-subscriptions.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/find-forgotten-subscriptions.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/find-forgotten-subscriptions.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/find-forgotten-subscriptions.html"/>
+  <url><loc>https://alastic.id/guides/find-forgotten-subscriptions</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/find-forgotten-subscriptions"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/find-forgotten-subscriptions"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/find-forgotten-subscriptions"/>
   </url>
-  <url><loc>https://alastic.id/id/guides/find-forgotten-subscriptions.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/find-forgotten-subscriptions.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/find-forgotten-subscriptions.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/find-forgotten-subscriptions.html"/>
+  <url><loc>https://alastic.id/id/guides/find-forgotten-subscriptions</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/find-forgotten-subscriptions"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/find-forgotten-subscriptions"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/find-forgotten-subscriptions"/>
   </url>
-  <url><loc>https://alastic.id/guides/thermal-printer-guide.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/thermal-printer-guide.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/thermal-printer-guide.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/thermal-printer-guide.html"/>
+  <url><loc>https://alastic.id/guides/thermal-printer-guide</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/thermal-printer-guide"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/thermal-printer-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/thermal-printer-guide"/>
   </url>
-  <url><loc>https://alastic.id/id/guides/thermal-printer-guide.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/thermal-printer-guide.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/thermal-printer-guide.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/thermal-printer-guide.html"/>
+  <url><loc>https://alastic.id/id/guides/thermal-printer-guide</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/thermal-printer-guide"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/thermal-printer-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/thermal-printer-guide"/>
   </url>
-  <url><loc>https://alastic.id/guides/laundry-pricing-per-kilo.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/laundry-pricing-per-kilo.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/harga-laundry-kiloan.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/laundry-pricing-per-kilo.html"/>
+  <url><loc>https://alastic.id/guides/laundry-pricing-per-kilo</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/laundry-pricing-per-kilo"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/harga-laundry-kiloan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/laundry-pricing-per-kilo"/>
   </url>
-  <url><loc>https://alastic.id/id/guides/harga-laundry-kiloan.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/laundry-pricing-per-kilo.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/harga-laundry-kiloan.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/laundry-pricing-per-kilo.html"/>
+  <url><loc>https://alastic.id/id/guides/harga-laundry-kiloan</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/laundry-pricing-per-kilo"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/harga-laundry-kiloan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/laundry-pricing-per-kilo"/>
   </url>
-  <url><loc>https://alastic.id/guides/calm-an-overloaded-mind.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/calm-an-overloaded-mind.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/tenangkan-pikiran-lima-cara.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/calm-an-overloaded-mind.html"/>
+  <url><loc>https://alastic.id/guides/calm-an-overloaded-mind</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/calm-an-overloaded-mind"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/tenangkan-pikiran-lima-cara"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/calm-an-overloaded-mind"/>
   </url>
-  <url><loc>https://alastic.id/id/guides/tenangkan-pikiran-lima-cara.html</loc><lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/calm-an-overloaded-mind.html"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/tenangkan-pikiran-lima-cara.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/calm-an-overloaded-mind.html"/>
+  <url><loc>https://alastic.id/id/guides/tenangkan-pikiran-lima-cara</loc><lastmod>2026-10-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/guides/calm-an-overloaded-mind"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/guides/tenangkan-pikiran-lima-cara"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/guides/calm-an-overloaded-mind"/>
   </url>
-  <url><loc>https://alastic.id/rebahan-alert.html</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://alastic.id/rebahan-alert</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://alastic.id/staywaras/</loc><lastmod>2026-11-06</lastmod></url>
-  <url><loc>https://alastic.id/staywaras/privacy.html</loc><lastmod>2026-11-06</lastmod></url>
-  <url><loc>https://alastic.id/anker/privacy.html</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://alastic.id/trillionthrone/privacy.html</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://alastic.id/trillionthrone/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://alastic.id/trillionthrone/privacy</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://alastic.id/ronda/privacy</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://alastic.id/iloveword/</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://alastic.id/iloveword/privacy</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://alastic.id/setrum/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://alastic.id/id/kalkulator-token-listrik.html</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://alastic.id/setrum/privacy.html</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://alastic.id/setrum/privacy</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://alastic.id/id/kalkulator-token-listrik</loc><lastmod>2026-11-18</lastmod></url>
 </urlset>

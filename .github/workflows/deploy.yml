@@ -1,4 +1,4 @@
-# Deploys the static site to Cloudflare Pages on every push to main.
+# Deploys the static site to Cloudflare Pages project alastic-web (alastic.id) on every push to main.
 # Needs repo secrets: CLOUDFLARE_API_TOKEN (Pages edit) and CLOUDFLARE_ACCOUNT_ID.
 name: Deploy site
 on:
@@ -13,7 +13,7 @@ jobs:
       - run: |
           mkdir -p public_out
           tar --exclude=./.git --exclude=./.github --exclude=./public_out --exclude=./README.md -cf - . | tar -xf - -C public_out
-      - run: npx --yes wrangler@4 pages deploy public_out --project-name=alastic-site --branch=main --commit-dirty=true
+      - run: npx --yes wrangler@4 pages deploy public_out --project-name=alastic-web --branch=main --commit-dirty=true
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: 6c2efd2652c99d369ce4509dc0b3a086

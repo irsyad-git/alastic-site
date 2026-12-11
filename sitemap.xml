@@ -140,4 +140,44 @@
   <url><loc>https://alastic.id/setrum/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://alastic.id/setrum/privacy</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://alastic.id/id/kalkulator-token-listrik</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://alastic.id/shortlink/</loc><lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/shortlink/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/shortlink/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/shortlink/"/>
+  </url>
+  <url><loc>https://alastic.id/id/shortlink/</loc><lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/shortlink/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/shortlink/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/shortlink/"/>
+  </url>
+  <url><loc>https://alastic.id/shortlink/privacy</loc><lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/shortlink/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/shortlink/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/shortlink/privacy"/>
+  </url>
+  <url><loc>https://alastic.id/id/shortlink/privacy</loc><lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/shortlink/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/shortlink/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/shortlink/privacy"/>
+  </url>
+  <url><loc>https://alastic.id/shortlink/terms</loc><lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/shortlink/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/shortlink/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/shortlink/terms"/>
+  </url>
+  <url><loc>https://alastic.id/id/shortlink/terms</loc><lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/shortlink/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/shortlink/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/shortlink/terms"/>
+  </url>
+  <url><loc>https://alastic.id/shortlink/acceptable-use</loc><lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/shortlink/acceptable-use"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/shortlink/acceptable-use"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/shortlink/acceptable-use"/>
+  </url>
+  <url><loc>https://alastic.id/id/shortlink/acceptable-use</loc><lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alastic.id/shortlink/acceptable-use"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://alastic.id/id/shortlink/acceptable-use"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alastic.id/shortlink/acceptable-use"/>
+  </url>
 </urlset>

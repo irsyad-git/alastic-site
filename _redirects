@@ -1,0 +1,37 @@
+# Privacy addresses written in some app store notes; the pages live at /<app>/privacy
+/privacy/glimseek /glimseek/privacy 301
+/privacy/glimseek/ /glimseek/privacy 301
+/privacy/proofcast /proofcast/privacy 301
+/privacy/proofcast/ /proofcast/privacy 301
+/privacy/shelfscale /shelfscale/privacy 301
+/privacy/shelfscale/ /shelfscale/privacy 301
+
+# App folders without a page of their own
+/anker /#products 302
+/anker/ /#products 302
+/cekqris /#products 302
+/cekqris/ /#products 302
+/dapurgizi /#products 302
+/dapurgizi/ /#products 302
+/gema /#products 302
+/gema/ /#products 302
+/glimseek /#products 302
+/glimseek/ /#products 302
+/herbarly /#products 302
+/herbarly/ /#products 302
+/kilomate /#products 302
+/kilomate/ /#products 302
+/pantrova /#products 302
+/pantrova/ /#products 302
+/proofcast /#products 302
+/proofcast/ /#products 302
+/ratiograph /#products 302
+/ratiograph/ /#products 302
+/ronda /#products 302
+/ronda/ /#products 302
+/shelfscale /#products 302
+/shelfscale/ /#products 302
+/trickle /#products 302
+/trickle/ /#products 302
+/wickwise /#products 302
+/wickwise/ /#products 302
